@@ -1,0 +1,18 @@
+<h3>Pedido de {{ customer.name }}</h3>
+
+<table>
+  <tr>
+    <th>Producto</th>
+    <th>Precio</th>
+    <th>Cantidad</th>
+    <th>Subtotal</th>
+  </tr>
+  <tr *ngFor="let order of orders">
+    <th>{{ order.product }}</th>
+    <th>{{ order.price }}</th>
+    <th>{{ order.quantity }}</th>
+    <th>{{ order.price * order.quantity }}</th>
+  </tr>
+</table>
+
+<p><strong>Total: S/ {{ total }}</strong></p>

@@ -1,0 +1,31 @@
+ul {
+  list-style: none;
+  padding: 0;
+  max-width: 400px;
+  margin: auto;
+}
+
+li {
+  padding: 12px;
+  margin-bottom: 8px;
+  background: #f5f5f5;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  border-left: 5px solid transparent;
+}
+
+li:hover {
+  background: #e3f2fd;
+}
+
+li.selected {
+  background: #bbdefb;
+  border-left: 5px solid #1976d2;
+  font-weight: bold;
+}
+
+h2 {
+  text-align: center;
+  color: #444;
+}

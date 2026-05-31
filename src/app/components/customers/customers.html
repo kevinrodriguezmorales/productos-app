@@ -1,0 +1,10 @@
+<h2>Clientes</h2>
+
+<ul>
+  <li *ngFor="let customer of customers" (click)="selectCustomer(customer)" [class.selected]="customer === selectedCustomer">
+    {{ customer.name }}
+  </li>
+</ul>
+
+<app-orders *ngIf="selectedCustomer" [customer]="selectedCustomer" [orders]="orders"></app-orders>
+
